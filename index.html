@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>JavaScript DOM Lecture 8</title>
+</head>
+
+<body>
+  <div class="container">
+    <h1 id="header">Welcome to Lecture 8 Webpage</h1>
+    <div id="topSection" class="row">
+      <p><span class="classtwo">A</span> This is my page which <span class="classone">can</span>
+        change!</p>
+        <p><span class="classtwo">B</span> We will see <a href="
+          http://www.sfu.ca">Everything</a> that happens when we <span class="classone">do
+          </span> some changes.</p>
+          <p><span class="classtwo">C</span> Elements can <a href="http://www.google.com">now</a> change and you <span class="classone">can</span> select them by Class, ID and other
+            methods.</p>
+            <div class="classone"><span class="classtwo">D</span> This is a Div with the class that is the
+              same as the spans.</div>
+    </div>
+    <div id="outPut" class="row">
+      <p id="outputContent" class="outputClass"> This is where the content will change!!!
+        <span class="classone">Test.</span>
+        <span class="classone">This is just a new div.</span></p>
+    </div>
+    <div class="rowOne">
+      <p> Buttons</p>
+      <button id="btnA">Button A</button>
+      <button id="btnB">Button B</button>
+      <button id="btnC">Button C</button>
+    </div>
+    <div class="row">
+      <p> Lists</p>
+      <ul id="mylist">
+        <li id="listA" class="listClass">List A</li>
+        <li id="listB" class="listClass">List B</li>
+        <li id="listC" class="listClass">List C</li>
+        <li id="listD" class="listClass">List D</li>
+        <li id="listE" class="listClass">List E</li>
+      </ul>
+    </div>
+    <div class="rowOne">
+      <p> Form</p>
+      <form>
+        Name: <input name="firstName" type="text" id="firstName" value="firstName value">
+        <br>
+        Email: <input name="email" type="email" id="email">
+        <br>
+        <input name="submitButton" type="submit" id="submitButton">
+      </form>
+    </div>
+    <div class="row">
+        <p> Images Links</p>
+        <p>Here is a link to a<a href="http://www.google.com"> website.</a> </p>
+        <p> This is a webpage for testing and doing in-class exercises.
+            This is just a second <span class="second">span</span> <span class="classtwo">This is
+            another new div</span> In this section we added some images</p>
+        <p> <img id="myImage" src="http://lorempixel.com/400/200/" alt="temp image 1"> </p>
+    </div>
+    <div class="row">
+      <p> <img id="myImage" src="http://lorempixel.com/400/200/" alt="temp image 2"> </p>
+    </div>
+    <div id="footer"class="row">
+    <div > Here is another div. </div>
+    <script src="js/script1.js"></script> 
+<!--    <script src="js/script2.js"></script>-->
+  </body>
+</html>
